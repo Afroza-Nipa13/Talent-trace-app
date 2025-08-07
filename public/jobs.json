@@ -1,0 +1,354 @@
+[
+   {
+        "id": "1",
+        "name": "TechNova Solutions",
+        "logo": "https://technovasolutions.io/wp-content/uploads/2024/02/tech-nova-1-e1707564789242.png",
+        "location": "San Francisco, CA",
+        "website": "https://www.technova.com",
+        "industry": "Software Development",
+        "jobs": [
+          {
+            "id": "job-001",
+            "title": "Frontend Developer",
+            "bannerImage": "https://media.istockphoto.com/id/1359838986/photo/the-manager-is-reading-the-resume-and-is-interviewing-the-new-employee-negotiating-business.jpg?s=612x612&w=0&k=20&c=x6gpp9jg1zb0rJ3Xnvor4dZT8-mAGQ4XAza4y3cN_-w=",
+            "location": "Remote",
+            "salary": "$70,000 - $90,000",
+            "jobType": "Full-time",
+            "description": "Develop and maintain user-facing features using React.js.",
+            "requirements": [
+              "Proficient in HTML, CSS, and JavaScript",
+              "Experience with React",
+              "Familiarity with RESTful APIs",
+              "Understanding of responsive design",
+              "Good communication skills"
+            ]
+          },
+          {
+            "id": "job-002",
+            "title": "Backend Developer",
+            "bannerImage": "https://media.istockphoto.com/id/1359838986/photo/the-manager-is-reading-the-resume-and-is-interviewing-the-new-employee-negotiating-business.jpg?s=612x612&w=0&k=20&c=x6gpp9jg1zb0rJ3Xnvor4dZT8-mAGQ4XAza4y3cN_-w=",
+            "location": "San Francisco, CA",
+            "salary": "$80,000 - $100,000",
+            "jobType": "Full-time",
+            "description": "Build and maintain APIs and server-side logic.",
+            "requirements": [
+              "Experience with Node.js and Express",
+              "Knowledge of databases (MongoDB, SQL)",
+              "Familiar with cloud services (AWS, GCP)",
+              "Understanding of microservices architecture",
+              "Team collaboration skills"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "2",
+        "name": "HealthBridge Inc.",
+        "logo": "https://cdn.prod.website-files.com/5e5e5ab05c76d595c7d65d36/630cbae0ded60194178eeaf6_logo.svg",
+        "location": "Austin, TX",
+        "website": "https://www.healthbridge.io",
+        "industry": "Healthcare Technology",
+        "jobs": [
+          {
+            "id": "job-003",
+            "title": "Data Analyst",
+            "bannerImage":"https://media.istockphoto.com/id/1359838986/photo/the-manager-is-reading-the-resume-and-is-interviewing-the-new-employee-negotiating-business.jpg?s=612x612&w=0&k=20&c=x6gpp9jg1zb0rJ3Xnvor4dZT8-mAGQ4XAza4y3cN_-w=",
+            "location": "Austin, TX",
+            "salary": "$65,000 - $85,000",
+            "jobType": "Full-time",
+            "description": "Analyze healthcare data to improve patient outcomes.",
+            "requirements": [
+              "Strong SQL and Excel skills",
+              "Experience with Python or R",
+              "Knowledge of data visualization tools (Tableau, Power BI)",
+              "Attention to detail",
+              "Healthcare data experience is a plus"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "3",
+        "name": "EduCraft Academy",
+        "logo": "https://educraft.tech/wp-content/uploads/2022/12/Educraft_eLearning_Academy_ENG_v1.svg",
+        "location": "New York, NY",
+        "website": "https://www.educraft.academy",
+        "industry": "E-learning",
+        "jobs": [
+          {
+            "id": "job-004",
+            "title": "Content Writer",
+            "bannerImage": "https://media.istockphoto.com/id/1359838986/photo/the-manager-is-reading-the-resume-and-is-interviewing-the-new-employee-negotiating-business.jpg?s=612x612&w=0&k=20&c=x6gpp9jg1zb0rJ3Xnvor4dZT8-mAGQ4XAza4y3cN_-w=",
+            "location": "Remote",
+            "salary": "$40,000 - $55,000",
+            "jobType": "Part-time",
+            "description": "Create educational content for online courses.",
+            "requirements": [
+              "Excellent writing and grammar skills",
+              "Ability to research topics thoroughly",
+              "Familiarity with SEO principles",
+              "Experience with LMS platforms is a plus",
+              "Creative mindset"
+            ]
+          },
+          {
+            "id": "job-005",
+            "title": "Instructional Designer",
+            "bannerImage": "https://media.istockphoto.com/id/1359838986/photo/the-manager-is-reading-the-resume-and-is-interviewing-the-new-employee-negotiating-business.jpg?s=612x612&w=0&k=20&c=x6gpp9jg1zb0rJ3Xnvor4dZT8-mAGQ4XAza4y3cN_-w=",
+            "location": "New York, NY",
+            "salary": "$70,000 - $90,000",
+            "jobType": "Full-time",
+            "description": "Design and structure effective online learning experiences.",
+            "requirements": [
+              "Experience in instructional design",
+              "Knowledge of e-learning tools (Articulate, Captivate)",
+              "Strong organizational skills",
+              "Understanding of adult learning theory",
+              "Project management experience"
+            ]
+          }
+        ]
+      },
+   {
+      "id": "4",
+      "name": "FinEdge Analytics",
+      "logo": "https://www.finedge.in/webapp_assets/images/logo.png",
+      "location": "Chicago, IL",
+      "website": "https://www.finedge.com",
+      "industry": "Financial Services",
+      "jobs": [
+        {
+          "id": "job-006",
+          "title": "Financial Analyst",
+          "bannerImage": "https://media.istockphoto.com/id/1359838986/photo/the-manager-is-reading-the-resume-and-is-interviewing-the-new-employee-negotiating-business.jpg?s=612x612&w=0&k=20&c=x6gpp9jg1zb0rJ3Xnvor4dZT8-mAGQ4XAza4y3cN_-w=",
+          "location": "Chicago, IL",
+          "salary": "$75,000 - $95,000",
+          "jobType": "Full-time",
+          "description": "Evaluate financial data and provide insights for strategic decisions.",
+          "requirements": [
+            "Bachelor's in Finance or Accounting",
+            "Advanced Excel and modeling skills",
+            "Strong analytical thinking",
+            "Experience with budgeting and forecasting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "GreenGrid Energy",
+      "logo": "https://cdn.prod.website-files.com/641c1cf7a5b8f54fc8f0b8dd/641c1cf7a5b8f51cbef0b914_GGE_Logo_2.svg",
+      "location": "Seattle, WA",
+      "website": "https://www.greengridenergy.com",
+      "industry": "Renewable Energy",
+      "jobs": [
+        {
+          "id": "job-007",
+          "title": "Project Manager",
+          "bannerImage": "https://www.shutterstock.com/image-photo/closeup-on-businessman-holding-card-260nw-581019619.jpg",
+          "location": "Seattle, WA",
+          "salary": "$85,000 - $110,000",
+          "jobType": "Full-time",
+          "description": "Manage and deliver clean energy projects efficiently.",
+          "requirements": [
+            "PMP Certification preferred",
+            "3+ years in project management",
+            "Strong communication and leadership",
+            "Knowledge of renewable energy solutions"
+          ]
+        },
+        {
+          "id": "job-008",
+          "title": "Mechanical Engineer",
+          "bannerImage": "https://experisindia.com/images/roles-of-job-placement-consultancy.webp",
+          "location": "Remote",
+          "salary": "$80,000 - $100,000",
+          "jobType": "Full-time",
+          "description": "Design and test clean energy systems and components.",
+          "requirements": [
+            "Bachelor’s in Mechanical Engineering",
+            "CAD and simulation software proficiency",
+            "Problem-solving skills",
+            "Experience in clean energy is a plus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "MarketHive",
+      "logo": "https://markethive.com/img/logo.png",
+      "location": "New York, NY",
+      "website": "https://www.markethive.io",
+      "industry": "Digital Marketing",
+      "jobs": [
+        {
+          "id": "job-009",
+          "title": "SEO Specialist",
+          "bannerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgLh367B9su4FoKdWYpIx2GvSouKuyJYTtYIQX3lBdEzOchHYRAp7csal-bcyT7vAqcdQ&usqp=CAU",
+          "location": "Remote",
+          "salary": "$50,000 - $70,000",
+          "jobType": "Full-time",
+          "description": "Optimize websites for search engines to improve rankings.",
+          "requirements": [
+            "Proven SEO experience",
+            "Knowledge of Google Analytics & Search Console",
+            "Keyword research tools experience",
+            "Understanding of link building"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "ByteBridge Technologies",
+      "logo": "https://media.bytebt.com/wp-content/uploads/2023/07/logo-new.png",
+      "location": "Denver, CO",
+      "website": "https://www.bytebridge.tech",
+      "industry": "IT Services",
+      "jobs": [
+        {
+          "id": "job-010",
+          "title": "DevOps Engineer",
+          "bannerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcnAdyVl3IN7Xq4yl-AOlnKsnwMJ0-lca06A&s",
+          "location": "Denver, CO",
+          "salary": "$90,000 - $120,000",
+          "jobType": "Full-time",
+          "description": "Implement CI/CD pipelines and manage cloud infrastructure.",
+          "requirements": [
+            "Experience with Docker, Kubernetes",
+            "AWS or Azure experience",
+            "Linux server management",
+            "Scripting skills (Bash, Python)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "UrbanDesign Studio",
+      "logo": "https://urbandesignstudionv.com/wp-content/uploads/2017/01/UDS-logo-horz-rev.png",
+      "location": "Los Angeles, CA",
+      "website": "https://www.urbandesignstudio.com",
+      "industry": "Architecture & Design",
+      "jobs": [
+        {
+          "id": "job-011",
+          "title": "Graphic Designer",
+          "bannerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRUBoyO2g54GGOyHcj-ivQ_6zqt1mrl3C2aw&s",
+          "location": "Los Angeles, CA",
+          "salary": "$45,000 - $60,000",
+          "jobType": "Part-time",
+          "description": "Create visual content for marketing and presentations.",
+          "requirements": [
+            "Proficiency in Adobe Creative Suite",
+            "Strong creative portfolio",
+            "Attention to detail",
+            "Understanding of branding principles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "AutoPilot AI",
+      "logo": "https://i0.wp.com/aiautopilot.ai/wp-content/uploads/2023/11/autopilot-5.png?w=483&ssl=1",
+      "location": "Palo Alto, CA",
+      "website": "https://www.autopilot.ai",
+      "industry": "Artificial Intelligence",
+      "jobs": [
+        {
+          "id": "job-012",
+          "title": "AI Researcher",
+          "bannerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRUBoyO2g54GGOyHcj-ivQ_6zqt1mrl3C2aw&s",
+          "location": "Palo Alto, CA",
+          "salary": "$120,000 - $150,000",
+          "jobType": "Full-time",
+          "description": "Conduct research in deep learning and machine vision.",
+          "requirements": [
+            "Ph.D. or MS in CS/AI/ML",
+            "Strong Python & PyTorch skills",
+            "Publication record in ML conferences",
+            "Experience with large datasets"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "CodeVerse Labs",
+      "logo": "https://cdn.prod.website-files.com/6165b74221c0712ba456e3b6/6165b8f90ce1a399de9cef63_Logo%20Mark.svg",
+      "location": "Remote",
+      "website": "https://www.codeverse.dev",
+      "industry": "Software Training",
+      "jobs": [
+        {
+          "id": "job-013",
+          "title": "Full Stack Instructor",
+          "bannerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRUBoyO2g54GGOyHcj-ivQ_6zqt1mrl3C2aw&s",
+          "location": "Remote",
+          "salary": "$60,000 - $80,000",
+          "jobType": "Contract",
+          "description": "Teach web development using MERN stack to students.",
+          "requirements": [
+            "Strong MERN stack skills",
+            "Teaching or mentoring experience",
+            "Ability to explain complex concepts simply",
+            "Familiarity with Git and version control"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "FoodieTech",
+      "logo": "data:image/png;base64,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",
+      "location": "Miami, FL",
+      "website": "https://www.foodietech.com",
+      "industry": "Food Delivery Technology",
+      "jobs": [
+        {
+          "id": "job-014",
+          "title": "Mobile App Developer",
+          "bannerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRUBoyO2g54GGOyHcj-ivQ_6zqt1mrl3C2aw&s",
+          "location": "Miami, FL",
+          "salary": "$85,000 - $105,000",
+          "jobType": "Full-time",
+          "description": "Develop and maintain our food delivery mobile app.",
+          "requirements": [
+            "Experience with React Native or Flutter",
+            "Strong knowledge of mobile UX/UI",
+            "APIs and mobile data handling",
+            "Version control using Git"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "name": "TravelNest",
+      "logo": "https://framerusercontent.com/modules/Spt5s5Lkhs23qE0bMLoH/8nmDI0emRc89k5RJgaBW/assets/2AJSJ9Ii1DE1UJIV6JVPI7taHI.svg",
+      "location": "Boston, MA",
+      "website": "https://www.travelnest.io",
+      "industry": "Travel & Hospitality",
+      "jobs": [
+        {
+          "id": "job-015",
+          "title": "Customer Support Agent",
+          "bannerImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRUBoyO2g54GGOyHcj-ivQ_6zqt1mrl3C2aw&s",
+          "location": "Remote",
+          "salary": "$35,000 - $45,000",
+          "jobType": "Full-time",
+          "description": "Provide travel booking support and handle customer queries.",
+          "requirements": [
+            "Excellent communication skills",
+            "Previous customer service experience",
+            "Knowledge of travel software is a plus",
+            "Flexible work schedule"
+          ]
+        }
+      ]
+    }
+
+  ]
+  
